@@ -17,6 +17,7 @@ All bylaws are an **explanation** or **extension** of the rules set on MyFantasy
 - [2. Schedule](#2-schedule-and-divisions)  
     - [2.1 Regular season](#21-regular-season)
     - [2.2 Playoffs](#22-playoffs)
+    - [2.3 Consolation Bracket](#23-consolation-bracket)
 - [3. Rookie draft](#3-rookie-draft)
     - [3.1 Order of picks](#31-order-of-picks)
 - [4. Waivers/free agents](#4-waiversfree-agents)
@@ -143,6 +144,28 @@ Team 2 vs. Wildcard Matchup Winner with highest seed
 
 Semi-Final Winner 1 vs. Semi-Final Winner 2
 
+### 2.3 Consolation Bracket
+
+From the 2026 season onwards, the six teams that don't qualify for the playoffs play in a Consolation Bracket during weeks 15 to 17. The winner receives an extra pick at the end of round 2 of the next rookie draft (pick 2.13).
+
+Teams are seeded by their final regular season standings, best record first (Team 1 to Team 6), with ties broken on points for. The bracket then runs the same way as the playoffs: Teams 1 and 2 get a bye through week 15.
+
+#### Week 15
+
+Consolation Matchup 1: Team 3 vs. Team 6  
+Consolation Matchup 2: Team 4 vs. Team 5
+
+#### Week 16
+
+Team 1 vs. Consolation Matchup Winner with lowest seed  
+Team 2 vs. Consolation Matchup Winner with highest seed
+
+#### Week 17
+
+Winner 1 vs. Winner 2, for pick 2.13
+
+Consolation Bracket results don't change the order of picks 1 to 6 (see 3.1).
+
 ## 3. ROOKIE DRAFT
 
 A 4-round rookie draft (slow email style) will be held each year starting on the second Saturday in May, using the draft facility on MyFantasyLeague.com. Each team will have 1 draft pick for each round. Picks are tradeable. A 10 hour pick clock will be in use, with the clock paused between the hours of 10pm and 6am.
@@ -165,6 +188,8 @@ Pick 9: Semi-Final loser with worst record
 Pick 10: Semi-Final loser with best record   
 Pick 11: Britannia Bowl losers   
 Pick 12: Britannia Bowl winners 
+
+The Consolation Bracket winner also receives pick 2.13, at the end of round 2 (see 2.3).
 
 In the event of any tie, the following tie-breakers shall be used, in order (roughly the same as for league standings, but ignoring head-to-head record and divisional record): 
 
